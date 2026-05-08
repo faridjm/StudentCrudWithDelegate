@@ -1,0 +1,14 @@
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\bin\Debug\net10.0\StudentCRUDWithDelegate.exe
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\bin\Debug\net10.0\StudentCRUDWithDelegate.deps.json
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\bin\Debug\net10.0\StudentCRUDWithDelegate.runtimeconfig.json
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\bin\Debug\net10.0\StudentCRUDWithDelegate.dll
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\bin\Debug\net10.0\StudentCRUDWithDelegate.pdb
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\StudentCRUDWithDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\StudentCRUDWithDelegate.AssemblyInfoInputs.cache
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\StudentCRUDWithDelegate.AssemblyInfo.cs
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\StudentCRUDWithDelegate.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\StudentCRUDWithDelegate.dll
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\refint\StudentCRUDWithDelegate.dll
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\StudentCRUDWithDelegate.pdb
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\StudentCRUDWithDelegate.genruntimeconfig.cache
+C:\Users\ASUS\source\repos\StudentCRUDWithDelegate\StudentCRUDWithDelegate\obj\Debug\net10.0\ref\StudentCRUDWithDelegate.dll
